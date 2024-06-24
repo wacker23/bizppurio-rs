@@ -1,0 +1,13 @@
+[package]
+name = "bizppurio"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+base64 = "0.22.1"
+chrono = "0.4.38"
+reqwest = { version = "0.12.5", features = ["json"] }
+serde = { version = "1.0.203", features = ["derive"] }
+tokio = { version = "1.38.0", features = ["full"] }
+tokio-util = { version = "0.7.11", features = ["full"] }
+uuid = { version = "1.8.0", features = ["v4"] }
